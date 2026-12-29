@@ -12,10 +12,10 @@ Focused on hand-written GPU kernels (`CUDA C++ / PTX / Triton`) and LLM inferenc
 
 ### Featured Repositories
 
-#### 1. [`Kernel_Optimazation-public`](https://github.com/lyell0710/Kernel_Optimazation-public) — Hopper `sm_90a` PTX GEMM & 3-Gen MoE Grouped GEMM
+#### 1. [`cuda-kernels`](https://github.com/lyell0710/cuda-kernels) — Hopper `sm_90a` PTX GEMM & 3-Gen MoE Grouped GEMM
 
-[![CI](https://github.com/lyell0710/Kernel_Optimazation-public/actions/workflows/ci.yml/badge.svg)](https://github.com/lyell0710/Kernel_Optimazation-public/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/badge/Release-v1.0.0-0969DA)](https://github.com/lyell0710/Kernel_Optimazation-public/releases/tag/v1.0.0)
+[![CI](https://github.com/lyell0710/cuda-kernels/actions/workflows/ci.yml/badge.svg)](https://github.com/lyell0710/cuda-kernels/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-0969DA)](https://github.com/lyell0710/cuda-kernels/releases/tag/v1.0.0)
 ![CUDA](https://img.shields.io/badge/CUDA-12.8%20%7C%2013.2-76B900?logo=nvidia&logoColor=white)
 ![Arch](https://img.shields.io/badge/Arch-sm__80%20%7C%20sm__89%20%7C%20sm__90a-0B5FFF)
 
